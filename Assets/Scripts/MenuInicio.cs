@@ -1,16 +1,19 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class MenuInicio : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] private string escenaJuego = "Level Select";
 
-    // Update is called once per frame
-    void Update()
+    private bool cargando;
+
+    // Se conecta al OnClick del Button
+    public void Empezar()
     {
-        
+        if (cargando) return;
+        cargando = true;
+        Debug.Log($"Cargando '{escenaJuego}'");
+        SceneManager.LoadScene(escenaJuego);
     }
 }
+

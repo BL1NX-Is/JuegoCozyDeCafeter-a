@@ -463,6 +463,9 @@ MonoBehaviour:
   calderoAnimator: {fileID: 0}
   estadoMezclar: mezclar
   estadoIdle: Idle
+  alMezclar:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &351485094
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1167,6 +1170,9 @@ MonoBehaviour:
   calderoAnimator: {fileID: 0}
   estadoMezclar: mezclar
   estadoIdle: Idle
+  alMezclar:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &742785226
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1601,6 +1607,9 @@ MonoBehaviour:
   calderoAnimator: {fileID: 0}
   estadoMezclar: mezclar
   estadoIdle: Idle
+  alMezclar:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &1002428252
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1757,6 +1766,9 @@ MonoBehaviour:
   calderoAnimator: {fileID: 0}
   estadoMezclar: mezclar
   estadoIdle: Idle
+  alMezclar:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!61 &1168014309
 BoxCollider2D:
   m_ObjectHideFlags: 0
