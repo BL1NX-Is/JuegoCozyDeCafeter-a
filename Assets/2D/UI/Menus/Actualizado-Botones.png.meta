@@ -6,7 +6,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -34,16 +34,16 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
-    wrapU: 0
-    wrapV: 0
+    wrapU: 1
+    wrapV: 1
     wrapW: 0
-  nPOTScale: 1
+  nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 0
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -52,9 +52,9 @@ TextureImporter:
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
-  alphaIsTransparency: 0
+  alphaIsTransparency: 1
   spriteTessellationDetail: -1
-  textureType: 0
+  textureType: 8
   textureShape: 1
   singleChannelComponent: 0
   flipbookRows: 1
@@ -95,12 +95,1640 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: Actualizado-Botones_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 873
+        width: 657
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76b4e9ca340b1441a729a664c15032c
+      internalID: 51644586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_1
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 992
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dcef1059bdc03f4caa4744636de173b
+      internalID: 1685375607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_2
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 901
+        width: 111
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b440f2bfe0e594bac30b40fb53b183
+      internalID: -1812880062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_3
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 815
+        width: 342
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e71ad4cf8552a61469735052274c0e85
+      internalID: -88696190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_4
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 987
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de855ec98d1be16438971ee5d2c118fa
+      internalID: 891450539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_5
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 987
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e37e7c1cf1c8f24281a2b7179a7d981
+      internalID: -2082795819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_6
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 986
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6aef0fd3b1620a4e98f397864b29edf
+      internalID: -959223092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_7
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 986
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8764d499c70b3e04880eaef4b3e1682c
+      internalID: 1531328215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_8
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 987
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5324d996d10555945a57d9fb69afbf63
+      internalID: 140145875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_9
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 986
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5dd0fef14857564ca4d83f5ec0594c2
+      internalID: -696716603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_10
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 985
+        width: 60
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb0d740cdae84847a31ef917e310c03
+      internalID: 240024433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_11
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 986
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 259481f73646e3845891b7b701dbd3bb
+      internalID: 462091744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_12
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 987
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed3944887f58a71419b9f63e7f57fff2
+      internalID: -190380789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_13
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 889
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e09dd166c5e4b04aab0ffbd6cbebad0
+      internalID: 1223755078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_14
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 899
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b017f1bf44ebeab49aa55753972bce54
+      internalID: 1092679895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_15
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 899
+        width: 69
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0fee84c29438f94086c61efdc000d4e
+      internalID: -1967705112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_16
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 899
+        width: 54
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592e42656d48f754990a5d2e3ddf158c
+      internalID: -2015557175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_17
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 899
+        width: 57
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d284c67343d59d4f819a28cc655cf96
+      internalID: 612761564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_18
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 899
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aaf4d434dc388541842b4bca9065087
+      internalID: -1340116658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_19
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 899
+        width: 55
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6da04d970d6ea3499c6bb77dd615119
+      internalID: -1259722178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_20
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 899
+        width: 61
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b8c5d01775c504d9ab18d339951bc5
+      internalID: 604645800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_21
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 899
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570ff9fc04488504fb4b15c5ac8fc3a3
+      internalID: -1453852016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_22
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 889
+        width: 69
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a8a53264f4c9a6438d38b9bb655a39b
+      internalID: 1245530796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_23
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 683
+        width: 287
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cdaf67033f3852468f0652ee6936088
+      internalID: -1645117077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_24
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 676
+        width: 287
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e421b9f649554f14a9a4fab826454a2a
+      internalID: -512472958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_25
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 655
+        width: 233
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1176831d4705b0c4da3feeb2b6a38bdb
+      internalID: 950966195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_26
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 806
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f7d6328a19a67d44a9fc3794c882f4a
+      internalID: -1888070390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_27
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 806
+        width: 58
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f54878416f81b34e9585aea57ba5b67
+      internalID: -82144886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_28
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 807
+        width: 60
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f8d0ae0be58cc4886f9a1c1a240e99
+      internalID: -1208965754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_29
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 806
+        width: 55
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401163ae433805b47b023f886c123b96
+      internalID: 1927772685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_30
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 806
+        width: 69
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e3a841715d486f4cac4728aa043e6b2
+      internalID: 1657639488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_31
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 806
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc20028d69dba1b49abad3b9873ad405
+      internalID: 1668500932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_32
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 807
+        width: 149
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e95e6aff6c15b40ad6dcd66040430a
+      internalID: -1219277881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_33
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 806
+        width: 56
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 281181d9e671c284fbc6becdcf1abce1
+      internalID: -493776029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_34
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 662
+        width: 87
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c21b6bc3316faf4d98c53025fc1a3f2
+      internalID: 1451780151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_35
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 666
+        width: 101
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e4f8cb3f5427a44cb2714890ce05fd7
+      internalID: 792735619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_36
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 701
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50195b446c3c21a49ae367d90727e65f
+      internalID: -1780621894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_37
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 701
+        width: 56
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0926db2189d89484dbfb86056b53f917
+      internalID: 2115394983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_38
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 700
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1726f6f2e90c3ec43bde75f8a277df32
+      internalID: 1254410446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_39
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 700
+        width: 56
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c5dac17612f3a8448e9f8db924f3f07
+      internalID: 260285390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_40
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 700
+        width: 57
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b54e55e6f02b3644bdc87bb437c550a
+      internalID: 1623085745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_41
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 701
+        width: 55
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1a4c92c633f5a14594baae3637bf32d
+      internalID: -758358803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_42
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 687
+        width: 56
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e7d04ca75edfe24580cb9cb929c9fb9
+      internalID: -866869421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_43
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 702
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5532bab8f4292d64f99258c9c83e205f
+      internalID: -544898359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_44
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 701
+        width: 44
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3110e011261024a43ac1e577c1d61022
+      internalID: 1741973910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_45
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 548
+        width: 506
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af9b75d103e1b2d40af267330a168b7c
+      internalID: -1976745902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_46
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 570
+        width: 452
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb1e805389e40f44851f490f4e6bcd6
+      internalID: -1004320726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_47
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 578
+        width: 47
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6a9652aca08ef45b8efed3286078cb
+      internalID: -19668459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_48
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 592
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fce96fa5db8c994993912dfb5d32aa4
+      internalID: -1321217668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_49
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 592
+        width: 44
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf50a012e11829245925e12b98a37e0e
+      internalID: -103033798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_50
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 592
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b3636d38d7abdb47b73a8b23fb95db2
+      internalID: 1800725811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_51
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 592
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee0a88301be78b47983db8f3863eb8c
+      internalID: -1091616125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_52
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 592
+        width: 54
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c527ce3de77844cadfd2ddf500983f
+      internalID: 964797648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_53
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 591
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3efc1ddc1b61d7140a138a0e7f8b10db
+      internalID: 353951729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_54
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 579
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cfbf49ee430f634088c1db10261c811
+      internalID: -511958026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_55
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 579
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add45ca3638b8694cb14520775814eba
+      internalID: 286207007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_56
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 189
+        width: 588
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f3b723785f6fe448bd02a10975b909
+      internalID: -959002976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_57
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 187
+        width: 515
+        height: 370
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe35731b7ad4984f8423d624b0c4edc
+      internalID: 678133194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_58
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 487
+        width: 51
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c74cfe67404fc418724030b72643fb
+      internalID: -801907380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_59
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 487
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9c7f1a5c80b34489566483fedac36e
+      internalID: 893666885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_60
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 487
+        width: 53
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026dd7595ceeffb4b8fbb5be3fa61f04
+      internalID: 956732881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_61
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 487
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b59bb2e65fd75a546ab06c74b44a6b99
+      internalID: -453479617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_62
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 487
+        width: 68
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d544d1bf19032439e06731740ec041
+      internalID: 1044283696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_63
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 487
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72765c54271a2dc4aaea4329422aa6e9
+      internalID: -2145667465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_64
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 474
+        width: 148
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12e779bad260704499d1754bf7b5e933
+      internalID: -455641030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_65
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 487
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5b7d060ca06ec4478659b7790b15349
+      internalID: 138012889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_66
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 358
+        width: 243
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2548e68ee98cb7b4589dcccc40059414
+      internalID: 2061626537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_67
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 174
+        width: 319
+        height: 275
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff314824284a5674bafa178f33093e9a
+      internalID: 1435594285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_68
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 239
+        width: 239
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b2d86cb4de15840857a71ac5e44e62
+      internalID: -1508318141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_69
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 31
+        width: 131
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b9c2cfa1f262fb4aa8cf945b35ad132
+      internalID: 1163560409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_70
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 31
+        width: 131
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb2db1fe73e65a54cb475d3a346f8aa7
+      internalID: -639035858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_71
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 27
+        width: 465
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce397c3b06730f42811d99142483678
+      internalID: -609003367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_72
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 25
+        width: 481
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35d152eeeae35894f997743884bef9a0
+      internalID: -1932097318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Actualizado-Botones_73
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 27
+        width: 466
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd2f581456e01224faaab339e8d2a685
+      internalID: -136670857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 74e90b369849dcf4a973719c8e185285
     internalID: 0
     vertices: []
     indices: 
@@ -108,8 +1736,84 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
-    nameFileIdTable: {}
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Actualizado-Botones_0: 51644586
+      Actualizado-Botones_1: 1685375607
+      Actualizado-Botones_10: 240024433
+      Actualizado-Botones_11: 462091744
+      Actualizado-Botones_12: -190380789
+      Actualizado-Botones_13: 1223755078
+      Actualizado-Botones_14: 1092679895
+      Actualizado-Botones_15: -1967705112
+      Actualizado-Botones_16: -2015557175
+      Actualizado-Botones_17: 612761564
+      Actualizado-Botones_18: -1340116658
+      Actualizado-Botones_19: -1259722178
+      Actualizado-Botones_2: -1812880062
+      Actualizado-Botones_20: 604645800
+      Actualizado-Botones_21: -1453852016
+      Actualizado-Botones_22: 1245530796
+      Actualizado-Botones_23: -1645117077
+      Actualizado-Botones_24: -512472958
+      Actualizado-Botones_25: 950966195
+      Actualizado-Botones_26: -1888070390
+      Actualizado-Botones_27: -82144886
+      Actualizado-Botones_28: -1208965754
+      Actualizado-Botones_29: 1927772685
+      Actualizado-Botones_3: -88696190
+      Actualizado-Botones_30: 1657639488
+      Actualizado-Botones_31: 1668500932
+      Actualizado-Botones_32: -1219277881
+      Actualizado-Botones_33: -493776029
+      Actualizado-Botones_34: 1451780151
+      Actualizado-Botones_35: 792735619
+      Actualizado-Botones_36: -1780621894
+      Actualizado-Botones_37: 2115394983
+      Actualizado-Botones_38: 1254410446
+      Actualizado-Botones_39: 260285390
+      Actualizado-Botones_4: 891450539
+      Actualizado-Botones_40: 1623085745
+      Actualizado-Botones_41: -758358803
+      Actualizado-Botones_42: -866869421
+      Actualizado-Botones_43: -544898359
+      Actualizado-Botones_44: 1741973910
+      Actualizado-Botones_45: -1976745902
+      Actualizado-Botones_46: -1004320726
+      Actualizado-Botones_47: -19668459
+      Actualizado-Botones_48: -1321217668
+      Actualizado-Botones_49: -103033798
+      Actualizado-Botones_5: -2082795819
+      Actualizado-Botones_50: 1800725811
+      Actualizado-Botones_51: -1091616125
+      Actualizado-Botones_52: 964797648
+      Actualizado-Botones_53: 353951729
+      Actualizado-Botones_54: -511958026
+      Actualizado-Botones_55: 286207007
+      Actualizado-Botones_56: -959002976
+      Actualizado-Botones_57: 678133194
+      Actualizado-Botones_58: -801907380
+      Actualizado-Botones_59: 893666885
+      Actualizado-Botones_6: -959223092
+      Actualizado-Botones_60: 956732881
+      Actualizado-Botones_61: -453479617
+      Actualizado-Botones_62: 1044283696
+      Actualizado-Botones_63: -2145667465
+      Actualizado-Botones_64: -455641030
+      Actualizado-Botones_65: 138012889
+      Actualizado-Botones_66: 2061626537
+      Actualizado-Botones_67: 1435594285
+      Actualizado-Botones_68: -1508318141
+      Actualizado-Botones_69: 1163560409
+      Actualizado-Botones_7: 1531328215
+      Actualizado-Botones_70: -639035858
+      Actualizado-Botones_71: -609003367
+      Actualizado-Botones_72: -1932097318
+      Actualizado-Botones_73: -136670857
+      Actualizado-Botones_8: 140145875
+      Actualizado-Botones_9: -696716603
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
