@@ -29,6 +29,9 @@ public class SacudirPolvo : MonoBehaviour
     [Header("Al terminar")]
     [SerializeField] private float esperaFinal = 1.5f;
     [SerializeField] private string escenaSiguiente = "";   // vacío = no cambia de escena
+
+    [Header("Eventos")]
+    public UnityEvent alAgarrarBotella;
     public UnityEvent alTerminar;
 
     private Collider2D miCollider;
@@ -49,6 +52,10 @@ public class SacudirPolvo : MonoBehaviour
         cam = Camera.main;
         posicionInicial = transform.position;
         activa = !bloqueadaAlInicio;
+
+        if (cam == null)
+            Debug.LogError("No hay cámara con el tag MainCamera en esta escena.");
+
         CrearParticulas();
     }
 
@@ -60,7 +67,7 @@ public class SacudirPolvo : MonoBehaviour
 
     private void Update()
     {
-        if (!activa || terminado || !TieneMouse()) return;
+        if (cam == null || !activa || terminado || !TieneMouse()) return;
 
         Vector3 mundo = PosicionMouseMundo();
 
@@ -70,6 +77,7 @@ public class SacudirPolvo : MonoBehaviour
             offset = transform.position - mundo;
             ultimoMouse = mundo;
             ultimaDireccion = Vector2.zero;
+            alAgarrarBotella?.Invoke();
         }
 
         if (arrastrando)
@@ -199,11 +207,11 @@ public class SacudirPolvo : MonoBehaviour
         render.material = mat;
 
         // Se dibujan por encima de la botella
-        SpriteRenderer sr = GetComponent<SpriteRenderer>();
-        if (sr != null)
+        SpriteRenderer sr2 = GetComponent<SpriteRenderer>();
+        if (sr2 != null)
         {
-            render.sortingLayerID = sr.sortingLayerID;
-            render.sortingOrder = sr.sortingOrder + 1;
+            render.sortingLayerID = sr2.sortingLayerID;
+            render.sortingOrder = sr2.sortingOrder + 1;
         }
 
         polvo.Play();

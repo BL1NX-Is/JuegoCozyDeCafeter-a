@@ -25,13 +25,17 @@ public class CortarIngredientes : MonoBehaviour
 
     [Header("Ajustes")]
     [SerializeField] private bool centrarEnTabla = true;
-    [SerializeField] private float tiempoVariante = 0.7f;   // cuánto se ve ya picado
+    [SerializeField] private float tiempoVariante = 0.7f;
     [SerializeField] private bool desaparecerAlTerminar = true;
 
     [Header("Al terminar todo")]
     [SerializeField] private string escenaSiguiente = "";   // vacío = no cambia de escena
     [SerializeField] private float esperaAntesDeCambiar = 1f;
-    public UnityEvent alCortarTodo;
+
+    [Header("Eventos")]
+    public UnityEvent alColocarEnTabla;   // un ingrediente quedó en la tabla
+    public UnityEvent alPicarIngrediente; // el cuchillo cortó un ingrediente
+    public UnityEvent alCortarTodo;       // se terminó el último ingrediente
 
     private Camera cam;
     private int siguiente;                  // índice del ingrediente que toca
@@ -48,8 +52,11 @@ public class CortarIngredientes : MonoBehaviour
     private void Awake()
     {
         cam = Camera.main;
+        if (cam == null)
+            Debug.LogError("No hay cámara con el tag MainCamera en esta escena.");
 
         if (tablaPicar == null) Debug.LogError("Asigna la tabla de picar (Collider2D).");
+
         if (cuchillo == null)
             Debug.LogError("Asigna el UtensilioCuchillo.");
         else
@@ -59,9 +66,16 @@ public class CortarIngredientes : MonoBehaviour
                 Debug.LogError("El cuchillo necesita un Collider2D.");
         }
 
+        if (ingredientes == null || ingredientes.Length == 0)
+            Debug.LogError("La lista de ingredientes está vacía.");
+
         foreach (Ingrediente ing in ingredientes)
         {
-            if (ing.objeto == null) continue;
+            if (ing.objeto == null)
+            {
+                Debug.LogError("Hay un elemento de la lista de ingredientes sin objeto asignado.");
+                continue;
+            }
             ing.posicionInicial = ing.objeto.transform.position;
             if (ing.objeto.GetComponent<Collider2D>() == null)
                 Debug.LogError($"'{ing.objeto.name}' necesita un Collider2D.");
@@ -70,7 +84,8 @@ public class CortarIngredientes : MonoBehaviour
 
     private void Update()
     {
-        if (ocupado || !TieneMouse() || siguiente >= ingredientes.Length) return;
+        if (cam == null || ocupado || !TieneMouse()) return;
+        if (ingredientes == null || siguiente >= ingredientes.Length) return;
 
         Vector3 mundo = PosicionMouseMundo();
 
@@ -85,7 +100,7 @@ public class CortarIngredientes : MonoBehaviour
             if (arrastradoIng == null && enTabla != null)
             {
                 Collider2D colIng = enTabla.objeto.GetComponent<Collider2D>();
-                if (arrastradoCol.Distance(colIng).isOverlapped)
+                if (colIng != null && arrastradoCol.Distance(colIng).isOverlapped)
                 {
                     StartCoroutine(Picar());
                     return;
@@ -141,9 +156,9 @@ public class CortarIngredientes : MonoBehaviour
         arrastradoIng = null;
         arrastradoCol = null;
 
+        // Soltó el cuchillo sin tocar el ingrediente: regresa a su lugar
         if (ing == null)
         {
-            // Soltó el cuchillo sin tocar el ingrediente: regresa
             obj.transform.position = cuchilloInicio;
             return;
         }
@@ -159,9 +174,14 @@ public class CortarIngredientes : MonoBehaviour
             }
 
             if (ing.spriteVariante == null)
+            {
                 StartCoroutine(SinCorte(ing));
+            }
             else
+            {
                 enTabla = ing; // ahora se habilita el cuchillo
+                alColocarEnTabla?.Invoke();
+            }
         }
         else
         {
@@ -186,8 +206,9 @@ public class CortarIngredientes : MonoBehaviour
         SpriteRenderer sr = ing.objeto.GetComponent<SpriteRenderer>();
         if (sr != null) sr.sprite = ing.spriteVariante;
 
-        yield return new WaitForSeconds(tiempoVariante);
+        alPicarIngrediente?.Invoke();
 
+        yield return new WaitForSeconds(tiempoVariante);
         yield return Terminar(ing);
     }
 

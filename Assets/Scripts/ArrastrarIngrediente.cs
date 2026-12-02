@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
@@ -16,6 +17,9 @@ public class ArrastrarIngrediente : MonoBehaviour
     [SerializeField] private string estadoMezclar = "mezclar";
     [SerializeField] private string estadoIdle = "Idle";
 
+    [Header("Eventos")]
+    public UnityEvent alMezclar; // el ingrediente tocó el caldero
+
     private Collider2D miCollider;
     private Camera cam;
     private bool arrastrando;
@@ -26,6 +30,9 @@ public class ArrastrarIngrediente : MonoBehaviour
     {
         miCollider = GetComponent<Collider2D>();
         cam = Camera.main;
+
+        if (cam == null)
+            Debug.LogError("No hay cámara con el tag MainCamera en esta escena.");
 
         if (calderoCollider == null || calderoAnimator == null)
         {
@@ -52,7 +59,7 @@ public class ArrastrarIngrediente : MonoBehaviour
 
     private void Update()
     {
-        if (usado || !TieneMouse()) return;
+        if (cam == null || usado || !TieneMouse()) return;
 
         Vector3 mundo = PosicionMouseMundo();
 
@@ -69,6 +76,7 @@ public class ArrastrarIngrediente : MonoBehaviour
             if (calderoCollider != null && miCollider.Distance(calderoCollider).isOverlapped)
             {
                 Mezclar();
+                return;
             }
         }
 
@@ -82,6 +90,8 @@ public class ArrastrarIngrediente : MonoBehaviour
     {
         usado = true;
         arrastrando = false;
+
+        alMezclar?.Invoke();
 
         // Oculta el ingrediente sin desactivar el objeto (para que la corrutina siga viva)
         miCollider.enabled = false;

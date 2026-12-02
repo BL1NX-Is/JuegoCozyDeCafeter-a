@@ -6,8 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Main_menu.unity
+    guid: 0a9332e5fadf1c943b999d6fbc9cb307
+  - enabled: 1
+    path: Assets/Scenes/Level Select.unity
+    guid: 54f65ec355f54c84a9b280d6e8d00fe7
+  - enabled: 1
+    path: Assets/Scenes/Cutting.unity
+    guid: b6ec9fd86789f9343beda0db2a9c731c
+  - enabled: 1
     path: Assets/Scenes/Kitchen.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Serving.unity
+    guid: e7450ee62be3dca4f8cdcf61889d7afe
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
